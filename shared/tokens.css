@@ -25,6 +25,12 @@
   --leading-display: 4.5rem;
   --tracking-display: -0.02em;
 
+  /* big type for the motion pieces (added 2026-11-28) */
+  --text-hero: 10rem; /* 160px */
+  --leading-hero: 9.5rem;
+  --text-giant: 12.5rem; /* 200px */
+  --leading-giant: 12.5rem;
+
   --text-heading: 2rem;
   --leading-heading: 2.25rem;
   --tracking-heading: -0.02em;
@@ -47,6 +53,8 @@
   --space-32: 2rem;
   --space-48: 3rem;
   --space-64: 4rem;
+  --space-96: 6rem;
+  --space-128: 8rem;
 
   --radius-small: 0.5rem;
   --radius-medium: 0.875rem;
